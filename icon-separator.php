@@ -4,7 +4,7 @@
  * Description:       A simple horizontal separator with icon.
  * Requires at least: 5.9
  * Requires PHP:      7.0
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            Phi Phan
  * Author URI:        https://boldblocks.net
  * Text Domain:       icon-separator
@@ -38,4 +38,4 @@ function icon_separator_block_init() {
 add_action( 'init', __NAMESPACE__ . '\\icon_separator_block_init' );
 
 // Load icons library.
-require_once __DIR__ . '\includes\icon-library.php';
+require_once __DIR__ . '/includes/icon-library.php';

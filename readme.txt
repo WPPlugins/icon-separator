@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      5.9
-Stable tag:        1.0.1
+Stable tag:        1.0.2
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -43,6 +43,11 @@ Anyone can use this plugin.
 2. Change separator's settings
 
 == Changelog ==
+
+= 1.0.2 =
+*Release Date - 19 April 2022*
+
+* REFACTOR code
 
 = 1.0.1 =
 *Release Date - 16 April 2022*
