@@ -4,13 +4,19 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      5.9
-Stable tag:        1.0.2
+Stable tag:        1.0.3
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
 A simple, lighweight icon separator block.
 
 == Description ==
+
+Features included:
+
+ ✓ Accessibility ready with 'separator' role.
+ ✓ Simple and easy to use but included full settings even with responsive width and responsive vertical margin.
+ ✓ An icon library included icons from "Bootstrap Icons", "Ionicons", "Dashicons" and new "WordPress Icons".
 
 == Installation ==
 
@@ -43,6 +49,11 @@ Anyone can use this plugin.
 2. Change separator's settings
 
 == Changelog ==
+
+= 1.0.3 =
+*Release Date - 21 April 2022*
+
+* DEV - Add separator role for accessibility
 
 = 1.0.2 =
 *Release Date - 19 April 2022*
