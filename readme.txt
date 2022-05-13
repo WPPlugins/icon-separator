@@ -3,14 +3,16 @@ Contributors:      Mr2P
 Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
-Tested up to:      5.9
-Stable tag:        1.0.4
+Tested up to:      6.0
+Stable tag:        1.0.5
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
-A simple, lighweight icon separator block.
+A simple, lightweight, accessibility-ready icon separator block.
 
 == Description ==
+
+A simple, lightweight, accessibility-ready icon separator block.
 
 Features included:
 
@@ -57,6 +59,11 @@ Anyone can use this plugin.
 2. Change separator's settings
 
 == Changelog ==
+
+= 1.0.5 =
+*Release Date - 30 April 2022*
+
+* DEV - Update color format
 
 = 1.0.4 =
 *Release Date - 28 April 2022*
