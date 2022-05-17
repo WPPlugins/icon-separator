@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      6.0
-Stable tag:        1.0.5
+Stable tag:        1.0.6
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -16,17 +16,20 @@ A simple, lightweight, accessibility-ready icon separator block.
 
 Features included:
 
- ✓ Accessibility ready with 'separator' role.
- ✓ Simple and easy to use but included full settings even with responsive width and responsive vertical margin.
- ✓ An icon library included icons from "Bootstrap Icons", "Ionicons", "Dashicons" and new "WordPress Icons".
+* Accessibility ready with 'separator' role.
+* Simple and easy to use but included full settings even with responsive width and responsive vertical margin.
+* An icon library included icons from "Bootstrap Icons", "Ionicons", "Dashicons" and new "WordPress Icons".
 
 If this plugin is useful for you, please do a quick review and [rate it](https://wordpress.org/support/plugin/icon-separator/reviews/#new-post) on WordPress.org to help it spread to more people. I would very much appreciate it.
 
 Please check out my other plugins if you're interested:
- - [Content Blocks Builder](https://wordpress.org/plugins/content-blocks-builder) - A tool to create blocks easily for your site directly on Block Editor.
- - [Block Enhancements](https://wordpress.org/plugins/block-enhancements) - A plugin to add more useful features to blocks likes: icon, box-shadow, transform...
- - [SVG Block](https://wordpress.org/plugins/svg-block) - A block to insert inline SVG image easily and safely. It also bundles with more than 3000 icons and some common non-rectangular dividers.
- - [Meta Field Block](https://wordpress.org/plugins/display-a-meta-field-as-block) - A block to display a meta field or a ACF field as block. It can also be used in the Query Loop block.
+
+* [Content Blocks Builder](https://wordpress.org/plugins/content-blocks-builder) - A tool to create blocks, patterns or variations easily for your site directly on the Block Editor.
+* [Block Enhancements](https://wordpress.org/plugins/block-enhancements) - A plugin to add more useful features to blocks likes: icon, box-shadow, transform...
+* [SVG Block](https://wordpress.org/plugins/svg-block) - A block to insert inline SVG images easily and safely. It also bundles with more than 3000 icons and some common non-rectangular dividers.
+* [Meta Field Block](https://wordpress.org/plugins/display-a-meta-field-as-block) - A block to display a meta field or an ACF field as a block. It can also be used in the Query Loop block.
+
+The plugin is developed using @wordpress/create-block.
 
 == Installation ==
 
@@ -56,9 +59,14 @@ Anyone can use this plugin.
 
 1. Create an icon separator
 
-2. Change separator's settings
+2. Change the separator's settings
 
 == Changelog ==
+
+= 1.0.6 =
+*Release Date - 12 May 2022*
+
+* REFACTOR - Update SDK
 
 = 1.0.5 =
 *Release Date - 30 April 2022*
@@ -68,7 +76,7 @@ Anyone can use this plugin.
 = 1.0.4 =
 *Release Date - 28 April 2022*
 
-* DEV - Add title to block registration in JS.
+* DEV - Add the title to block registration in JS.
 
 = 1.0.3 =
 *Release Date - 21 April 2022*
