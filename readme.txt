@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      6.0
-Stable tag:        1.0.8
+Stable tag:        1.1.0
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -62,6 +62,12 @@ Anyone can use this plugin.
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.1.0 =
+*Release Date - 27 July 2022*
+
+* DEV - Support converting from/to core/separator
+* DEV - Allow double click to insert icon from the modal
 
 = 1.0.8 =
 *Release Date - 30 Jun 2022*
