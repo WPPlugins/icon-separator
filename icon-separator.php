@@ -4,10 +4,9 @@
  * Description:       A simple horizontal separator with icon.
  * Requires at least: 5.9
  * Requires PHP:      7.0
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            Phi Phan
  * Author URI:        https://boldblocks.net
- * Text Domain:       icon-separator
  *
  * @package   IconSeparator
  * @copyright Copyright(c) 2022, Phi Phan
@@ -31,9 +30,6 @@ define( 'ICON_SEPARATOR_PATH', trailingslashit( plugin_dir_path( ICON_SEPARATOR_
  */
 function icon_separator_block_init() {
 	register_block_type( __DIR__ . '/build' );
-
-	// Load available translations.
-	wp_set_script_translations( 'boldblocks-icon-separator-editor-script', 'icon-separator' );
 }
 add_action( 'init', __NAMESPACE__ . '\\icon_separator_block_init' );
 

@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      6.0
-Stable tag:        1.1.0
+Stable tag:        1.1.1
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -25,9 +25,10 @@ If this plugin is useful for you, please do a quick review and [rate it](https:/
 Please check out my other plugins if you're interested:
 
 * [Content Blocks Builder](https://wordpress.org/plugins/content-blocks-builder) - A tool to create blocks, patterns or variations easily for your site directly on the Block Editor.
-* [Block Enhancements](https://wordpress.org/plugins/block-enhancements) - A plugin to add more useful features to blocks likes: icon, box-shadow, transform...
+* [Block Enhancements](https://wordpress.org/plugins/block-enhancements) - A plugin to add more useful features to blocks likes: icons, box-shadow, transform...
 * [SVG Block](https://wordpress.org/plugins/svg-block) - A block to insert inline SVG images easily and safely. It also bundles with more than 3000 icons and some common non-rectangular dividers.
 * [Meta Field Block](https://wordpress.org/plugins/display-a-meta-field-as-block) - A block to display a meta field or an ACF field as a block. It can also be used in the Query Loop block.
+* [Counting Number Block](https://wordpress.org/plugins/counting-number-block) - A block to display a number that has the number counting effect.
 
 The plugin is developed using @wordpress/create-block.
 
@@ -62,6 +63,11 @@ Anyone can use this plugin.
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.1.1 =
+*Release Date - 16 September 2022*
+
+* FIX - Load all localization text
 
 = 1.1.0 =
 *Release Date - 27 July 2022*
