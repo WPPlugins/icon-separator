@@ -4,7 +4,7 @@ Tags:              block, separator, SVG, icon, divider, gutenberg
 Requires PHP:      7.0.0
 Requires at least: 5.9.0
 Tested up to:      6.1
-Stable tag:        1.1.3
+Stable tag:        1.1.4
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -67,6 +67,12 @@ Anyone can use this plugin.
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.1.4 =
+*Release Date - 09 February 2023*
+
+* DEV - Add SVGO GUI tool to the SVG help text
+* DEV - Update SDK
 
 = 1.1.3 =
 *Release Date - 23 October 2022*
