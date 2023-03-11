@@ -12,7 +12,7 @@ namespace IconSeparator;
 // Exit if accessed directly.
 defined( 'ABSPATH' ) || exit;
 
-if ( ! class_exists( 'IconLibrary' ) ) :
+if ( ! class_exists( __NAMESPACE__ . '\IconLibrary' ) ) :
 	/**
 	 * The controller class for icon library.
 	 */
