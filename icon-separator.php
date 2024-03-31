@@ -4,7 +4,7 @@
  * Description:       A simple horizontal separator with icon.
  * Requires at least: 6.3
  * Requires PHP:      7.0
- * Version:           1.1.8
+ * Version:           1.2.0
  * Author:            Phi Phan
  * Author URI:        https://boldblocks.net
  *

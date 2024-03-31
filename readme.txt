@@ -3,8 +3,8 @@ Contributors:      Mr2P
 Tags:              block, separator, SVG, icon, divider, Gutenberg
 Requires PHP:      7.0.0
 Requires at least: 6.3
-Tested up to:      6.4
-Stable tag:        1.1.8
+Tested up to:      6.5
+Stable tag:        1.2.0
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -69,6 +69,14 @@ Anyone can use this plugin.
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.2.0 =
+*Release Date - 31 March 2024*
+
+* Added    - Allow uploading and loading SVG icons from the media library
+* Improved - Use the ToolPanel for inspector settings
+* Improved - Make the line rounded by default
+* Updated  - Update SDK
 
 = 1.1.8 =
 *Release Date - 23 September 2023*

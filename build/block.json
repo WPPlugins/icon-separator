@@ -5,7 +5,13 @@
   "title": "Icon Separator",
   "category": "design",
   "description": "A simple horizontal separator with icon.",
-  "keywords": ["separator", "icon", "divider", "svg", "image"],
+  "keywords": [
+    "separator",
+    "icon",
+    "divider",
+    "svg",
+    "image"
+  ],
   "attributes": {
     "icon": {
       "type": "string"
