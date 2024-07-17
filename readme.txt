@@ -3,8 +3,8 @@ Contributors:      Mr2P
 Tags:              block, separator, SVG, icon, divider
 Requires PHP:      7.0.0
 Requires at least: 6.3
-Tested up to:      6.5
-Stable tag:        1.2.1
+Tested up to:      6.6
+Stable tag:        1.2.2
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -69,6 +69,11 @@ Anyone can use this plugin.
 2. Change the separator's settings
 
 == Changelog ==
+
+= 1.2.2 =
+*Release Date - 23 May 2024*
+
+* Improved - Render line style popup on the left side
 
 = 1.2.1 =
 *Release Date - 28 April 2024*
